@@ -23,7 +23,7 @@ print(f"Минимальное количество коробок: {min_boxes(n
 
 # 4) Два делителя
 
-n = int(input("Введите число:"))
+n = int(input("Введите число: "))
 def check_divisibility(n):
     for i in range(1, n + 1):
         if i % 4 == 0:
