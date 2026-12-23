@@ -1,4 +1,12 @@
 # Byte-compiled / optimized / DLL files
+.venv/
+.idea/
+.vscode/
+test_example.py
+test_string_processor.py
+string_processor.py
+.pytest_cache/
+
 __pycache__/
 .vscode/
 tasks_treny/
