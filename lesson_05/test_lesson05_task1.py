@@ -1,8 +1,9 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
-BASE_URL = "https://httpbin.qa-territory.online"
+# Навигация и проверка URL
 
+BASE_URL = "https://httpbin.qa-territory.online"
 
 def test_navigation():
     driver = webdriver.Chrome()

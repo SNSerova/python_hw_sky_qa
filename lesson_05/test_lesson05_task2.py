@@ -1,6 +1,7 @@
 from selenium import webdriver
 from selenium.webdriver.common.by import By
 
+# Работа с текстовым полем и кнопкой
 
 def test_form_submission():
     driver = webdriver.Chrome()
